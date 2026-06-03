@@ -1,0 +1,89 @@
+{
+  "branding": {
+    "companyName": "Gilead Sciences / BIKTARVY",
+    "themeType": "pharma"
+  },
+  "colors": {
+    "primary": "#CF0A2C",
+    "secondary": "#edebe3",
+    "accent": "#CF0A2C",
+    "backgroundBody": "#ffffff",
+    "backgroundContainer": "#ffffff",
+    "textPrimary": "#000000",
+    "textSecondary": "#000000",
+    "textMuted": "#707070",
+    "border": "#cf0a2b"
+  },
+  "typography": {
+    "headingsFont": "Arial, sans-serif",
+    "bodyFont": "Arial, sans-serif",
+    "headingSize": "23px",
+    "bodySize": "13px",
+    "lineHeightBody": "1.15",
+    "disclaimerSize": "10px"
+  },
+  "layout": {
+    "containerWidth": "600px",
+    "paddingContainer": "20px 0",
+    "borderRadius": "0px",
+    "dividerStyle": "2px solid #cf0a2b"
+  },
+  "buttons": {
+    "backgroundColor": "#CF0A2C",
+    "textColor": "#ffffff",
+    "padding": "10px 25px",
+    "borderRadius": "3px",
+    "fontWeight": "normal",
+    "textDecoration": "none",
+    "shadow": "none"
+  },
+  "pharmaSpecifics": {
+    "hasDisclaimerSection": true,
+    "disclaimerBackgroundColor": "#e4e4e4",
+    "regulatoryLinksStyle": "blue underlined links with inline-flex display; overridden to brand black in email",
+    "prescribingInfoButtonPresent": false
+  },
+  "assets": {
+    "logoUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png",
+    "footerLogoUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/34f28675a572_588f5d96092d_858ffba93ad3_gilead_logo.png",
+    "bannerUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/bg-1760607403292-1770358489191-1770366913367-1776398001082-1776501869027.png",
+    "otherImages": [
+      {
+        "url": "https://d34j9aw1sdq1f5.cloudfront.net/components/7dc9ca68-ec23-46d0-9a60-cad21fc97534/44aee567-50ab-4afc-9bd5-911b18666a9c/17808_1_0.png",
+        "altText": "HIVTSQ patient satisfaction chart",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d34j9aw1sdq1f5.cloudfront.net/components/fc83288b-1c11-4055-a1ad-e64292363ddc/63596b2c-2ddf-4292-a096-03fb63f21eed/18218_1_0.png",
+        "altText": "Time to treatment change chart",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d34j9aw1sdq1f5.cloudfront.net/components/fc83288b-1c11-4055-a1ad-e64292363ddc/8a82af51-1f9c-4164-860c-47b77ac2bd46/18199_1_0.png",
+        "altText": "Risk of treatment change chart",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png",
+        "altText": "Download icon banner",
+        "width": "149",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/1bc1b12caa4f_19df42e3c070_89b901d5e902_gilead_pro.png",
+        "altText": "GileadPro banner",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/c89966fe2a64_0c1df1766ca1_af0b5d88ea22_barcode.gif",
+        "altText": "Pharmacovigilance QR/barcode",
+        "width": "59",
+        "height": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "branding": {
+    "companyName": "Gilead Sciences / BIKTARVY",
+    "themeType": "pharma"
+  },
+  "colors": {
+    "primary": "#CF0A2C",
+    "secondary": "#edebe3",
+    "accent": "#c00000",
+    "backgroundBody": "#ffffff",
+    "backgroundContainer": "#ffffff",
+    "textPrimary": "#000000",
+    "textSecondary": "#000000",
+    "textMuted": "#707070",
+    "border": "#e4e4e4"
+  },
+  "typography": {
+    "headingsFont": "Arial, sans-serif",
+    "bodyFont": "Arial, sans-serif",
+    "headingSize": "23px",
+    "bodySize": "12px",
+    "lineHeightBody": "1.25",
+    "disclaimerSize": "10px"
+  },
+  "layout": {
+    "containerWidth": "600px",
+    "paddingContainer": "20px 0",
+    "borderRadius": "0px",
+    "dividerStyle": "2px solid #cf0a2b"
+  },
+  "buttons": {
+    "backgroundColor": "#CF0A2C",
+    "textColor": "#ffffff",
+    "padding": "10px 25px",
+    "borderRadius": "3px",
+    "fontWeight": "normal",
+    "textDecoration": "none",
+    "shadow": "none"
+  },
+  "pharmaSpecifics": {
+    "hasDisclaimerSection": true,
+    "disclaimerBackgroundColor": "#e4e4e4",
+    "regulatoryLinksStyle": "blue underlined links with class .blueLink overriding to brand black; inline-flex display",
+    "prescribingInfoButtonPresent": false
+  },
+  "assets": {
+    "logoUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/70af4d47b795_78e7639f6139_ae1ab5ee8b53_biktarvy_logo.png",
+    "footerLogoUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/34f28675a572_588f5d96092d_858ffba93ad3_gilead_logo.png",
+    "bannerUrl": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/bg-1760607403292-1770358489191-1770366913367-1776398001082-1776501869027.png",
+    "otherImages": [
+      {
+        "url": "https://d34j9aw1sdq1f5.cloudfront.net/components/2b4538fd-51d3-4710-94be-f43d4433f6cb/b3df53e6-de66-4482-b328-091b346bc33a/17491_1_0.png",
+        "altText": "clinical chart image 1",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d34j9aw1sdq1f5.cloudfront.net/components/a304eb3f-0f37-4d68-a5c9-303be46f4b90/7a0c1590-2b8b-4cdd-b752-0e8650e0f87c/17479_1_0.png",
+        "altText": "clinical chart image 2",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/84c8e4925344_d4e7c662e705_028ad8eed8a2_050793a13eec_download.png",
+        "altText": "download resources graphic",
+        "width": "149",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/1bc1b12caa4f_19df42e3c070_89b901d5e902_gilead_pro.png",
+        "altText": "GileadPro banner",
+        "width": "550",
+        "height": null
+      },
+      {
+        "url": "https://d936lhxp4lgiz.cloudfront.net/873e70d2274a831c42320b777e100e9dd74f0ea3/c89966fe2a64_0c1df1766ca1_af0b5d88ea22_barcode.gif",
+        "altText": "pharmacovigilance QR barcode",
+        "width": "59",
+        "height": null
+      }
+    ]
+  }
+}

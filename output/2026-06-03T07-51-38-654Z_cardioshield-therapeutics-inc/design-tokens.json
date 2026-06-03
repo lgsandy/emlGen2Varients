@@ -1,0 +1,47 @@
+{
+  "branding": {
+    "companyName": "CardioShield Therapeutics Inc.",
+    "themeType": "pharma"
+  },
+  "colors": {
+    "primary": "#0c2340",
+    "secondary": "#00b2a9",
+    "accent": "#10b981",
+    "backgroundBody": "#f0f4f8",
+    "backgroundContainer": "#ffffff",
+    "textPrimary": "#0c2340",
+    "textSecondary": "#4b5563",
+    "textMuted": "#64748b",
+    "border": "#e2e8f0"
+  },
+  "typography": {
+    "headingsFont": "'Segoe UI', Helvetica, Arial, sans-serif",
+    "bodyFont": "'Segoe UI', Helvetica, Arial, sans-serif",
+    "headingSize": "32px",
+    "bodySize": "15px",
+    "lineHeightBody": "1.6",
+    "disclaimerSize": "11px"
+  },
+  "layout": {
+    "containerWidth": "600px",
+    "paddingContainer": "30px",
+    "borderRadius": "8px",
+    "dividerStyle": "1px solid #e2e8f0"
+  },
+  "buttons": {
+    "backgroundColor": "#00b2a9",
+    "textColor": "#ffffff",
+    "padding": "14px 28px",
+    "borderRadius": "6px",
+    "fontWeight": "700",
+    "textDecoration": "none",
+    "shadow": "0 4px 10px rgba(0, 178, 169, 0.3)"
+  },
+  "pharmaSpecifics": {
+    "hasDisclaimerSection": true,
+    "disclaimerBackgroundColor": "#f8fafc",
+    "regulatoryLinksStyle": "color: #0c2340; text-decoration: underline; font-weight: 600;",
+    "prescribingInfoButtonPresent": true
+  },
+  "assets": null
+}

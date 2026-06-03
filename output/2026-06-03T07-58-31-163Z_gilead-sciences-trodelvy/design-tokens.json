@@ -1,0 +1,59 @@
+{
+  "branding": {
+    "companyName": "Gilead Sciences / TRODELVY",
+    "themeType": "pharma"
+  },
+  "colors": {
+    "primary": "#003593",
+    "secondary": "#01714f",
+    "accent": "#35b376",
+    "backgroundBody": "#ffffff",
+    "backgroundContainer": "#ffffff",
+    "textPrimary": "#000000",
+    "textSecondary": "#000000",
+    "textMuted": "#50504f",
+    "border": "#000000"
+  },
+  "typography": {
+    "headingsFont": "Arial, sans-serif",
+    "bodyFont": "Arial, sans-serif",
+    "headingSize": "18px",
+    "bodySize": "13px",
+    "lineHeightBody": "1.15",
+    "disclaimerSize": "10px"
+  },
+  "layout": {
+    "containerWidth": "600px",
+    "paddingContainer": "20px",
+    "borderRadius": "0px",
+    "dividerStyle": "1.5px solid #000000"
+  },
+  "buttons": {
+    "backgroundColor": "#003593",
+    "textColor": "#ffffff",
+    "padding": "14px 23px",
+    "borderRadius": "0px",
+    "fontWeight": "700",
+    "textDecoration": "none",
+    "shadow": "none"
+  },
+  "pharmaSpecifics": {
+    "hasDisclaimerSection": true,
+    "disclaimerBackgroundColor": "#50504f",
+    "regulatoryLinksStyle": "blue underlined links with class .blueLink; often displayed inline-flex and inherit text color",
+    "prescribingInfoButtonPresent": false
+  },
+  "assets": {
+    "logoUrl": "https://d21sis9b3eupbe.cloudfront.net/c3d0f84627777124ebdda7bb6e44310b4521fa25/09885c2bd175_gilead_logo.png",
+    "footerLogoUrl": "https://d21sis9b3eupbe.cloudfront.net/c3d0f84627777124ebdda7bb6e44310b4521fa25/1e91e9a47af5_footer_gilead_logo.png",
+    "bannerUrl": "https://d21sis9b3eupbe.cloudfront.net/c3d0f84627777124ebdda7bb6e44310b4521fa25/fe5345b166c4_7df34e85b7bc_15885_uki_tro_vae_up_ie_trodelvyvae_dec2025.jpg",
+    "otherImages": [
+      {
+        "url": "https://dgg99061ord78.cloudfront.net/components/03419e83-47f9-4908-a099-eb82bac53120/8689578c-0144-4b77-a00a-567e4a4f0fe6/929976_1_0.jpg",
+        "altText": "inline clinical or informational graphic",
+        "width": "600",
+        "height": null
+      }
+    ]
+  }
+}
